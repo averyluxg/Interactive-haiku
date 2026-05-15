@@ -1,0 +1,35 @@
+/* styles.css */
+
+html {
+width: 100%;
+height: 100%;
+}
+
+body {
+margin: 1rem;
+background-color: #120E0E;
+color: #CABBBD;
+font-size: 5rem;
+font-weight: 800;
+overflow: hidden;
+
+background: black url("../img/kitty.jpg");
+background-repeat: repeat;
+}
+
+.grid-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 2rem;
+margin: 10% 4rem 0 4rem;
+}
+
+.last {
+padding-bottom: 2rem;
+border: 2px solid rgb(166, 131, 135);
+}
+
+div {
+transition-property: transform;
+transition-duration: 3s;
+}
